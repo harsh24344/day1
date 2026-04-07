@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Good Morning</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(135deg, #1E3A5F, #800020);
+            overflow: hidden;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 420px;
+            padding: 30px 20px;
+            text-align: center;
+            border-radius: 18px;
+            background: rgba(255, 255, 255, 0.12);
+            backdrop-filter: blur(12px);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+            animation: fadeIn 1.2s ease-out;
+        }
+
+        .heading {
+            font-size: 28px;
+            font-weight: 600;
+            color: #fff;
+            margin-bottom: 10px;
+            animation: slideDown 1s ease-out;
+        }
+
+        .subheading {
+            font-size: 16px;
+            font-weight: 300;
+            color: #f1f1f1;
+            margin-top: 8px;
+            opacity: 0.9;
+            animation: fadeIn 2s ease-out;
+        }
+
+        .image {
+            width: 100%;
+            max-width: 400px;
+            margin: 15px 0;
+            animation: float 3s ease-in-out infinite;
+        }
+
+        /* Animations */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: scale(0.95); }
+            to { opacity: 1; transform: scale(1); }
+        }
+
+        @keyframes slideDown {
+            from { opacity: 0; transform: translateY(-20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+            100% { transform: translateY(0px); }
+        }
+
+        /* Mobile responsiveness */
+        @media (max-width: 480px) {
+            .heading {
+                font-size: 22px;
+            }
+
+            .subheading {
+                font-size: 14px;
+            }
+
+            .container {
+                padding: 20px 15px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h1 class="heading">Good Morning, Avani</h1>
+        <img src="final1.png" alt="coffee teddy" class="image">
+        <p class="subheading">A cup of Coffee for you...Hope you have a really good Day Today</p>
+    </div>
+</body>
+
+</html>
